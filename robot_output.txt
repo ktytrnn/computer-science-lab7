@@ -1,0 +1,62 @@
+
+=== corridor ===
+#######
+#S...G#
+#######
+Мой алгоритм: status=found, moves=4, processed=4, checks=8
+Пример преподавателя: status=found, moves=4, processed=4, checks=8
+BFS: status=found, moves=4, processed=5, checks=16
+Сверка с примером преподавателя: совпадает.
+
+=== dead_end ===
+#######
+#S#..G#
+#.#.#.#
+#...#.#
+#######
+Мой алгоритм: status=found, moves=8, processed=8, checks=16
+Пример преподавателя: status=found, moves=8, processed=8, checks=16
+BFS: status=found, moves=8, processed=9, checks=32
+Сверка с примером преподавателя: совпадает.
+
+=== no_path ===
+#####
+#S#G#
+#####
+Мой алгоритм: status=trapped, moves=0, processed=1, checks=4
+Пример преподавателя: status=trapped, moves=0, processed=1, checks=4
+BFS: status=no_path, moves=null, processed=1, checks=4
+Сверка с примером преподавателя: совпадает.
+
+=== open_room ===
+#######
+#S....#
+#.....#
+#..G..#
+#.....#
+#.....#
+#######
+Мой алгоритм: status=cycle, moves=17, processed=17, checks=37
+Пример преподавателя: status=cycle, moves=17, processed=17, checks=37
+BFS: status=found, moves=4, processed=13, checks=48
+Сверка с примером преподавателя: совпадает.
+
+=== boundary ===
+S.G
+Мой алгоритм: status=found, moves=2, processed=2, checks=4
+Пример преподавателя: status=found, moves=2, processed=2, checks=4
+BFS: status=found, moves=2, processed=3, checks=8
+Сверка с примером преподавателя: совпадает.
+
+=== Индивидуальная карта variant-6 ===
+#########
+#....#.##
+#..#....#
+#....#..#
+#S###...#
+##.#.G..#
+#########
+Мой алгоритм: status=found, moves=11, processed=11, checks=21
+Пример преподавателя: status=found, moves=11, processed=11, checks=21
+BFS: status=found, moves=11, processed=24, checks=92
+Сверка с примером преподавателя: совпадает.
