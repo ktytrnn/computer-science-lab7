@@ -1,0 +1,1 @@
+PASS: 5 map scenarios, 5 invalid inputs, rotation checks, 79 corridor sizes
